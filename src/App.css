@@ -1,38 +1,75 @@
 .App {
   text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
   min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  background-color: #f5f5f5;
 }
 
-.App-link {
-  color: #61dafb;
+.main-content {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
 }
 
-@keyframes App-logo-spin {
+.page {
+  background-color: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  text-align: left;
+  animation: fadeIn 0.3s ease-in;
+}
+
+.page h1 {
+  color: #282c34;
+  font-size: 2rem;
+  margin-top: 0;
+  margin-bottom: 1rem;
+  border-bottom: 3px solid #775f15;
+  padding-bottom: 1rem;
+}
+
+.page p {
+  color: #555;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin: 1rem 0;
+}
+
+.page ul {
+  color: #555;
+  font-size: 1rem;
+  line-height: 1.8;
+  text-align: left;
+  margin: 1rem 0;
+}
+
+.page li {
+  margin: 0.5rem 0;
+}
+
+@keyframes fadeIn {
   from {
-    transform: rotate(0deg);
+    opacity: 0;
   }
   to {
-    transform: rotate(360deg);
+    opacity: 1;
+  }
+}
+
+@media (max-width: 768px) {
+  .main-content {
+    padding: 1rem;
+  }
+
+  .page {
+    padding: 1.5rem;
+  }
+
+  .page h1 {
+    font-size: 1.5rem;
+  }
+
+  .page p {
+    font-size: 1rem;
   }
 }
